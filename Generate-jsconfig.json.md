@@ -1,3 +1,0 @@
-```
-sfdx typings:lwc:jsconfig
-```
