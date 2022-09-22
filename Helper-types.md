@@ -32,3 +32,19 @@ Can be used on "objectApiName" property, like this:
 Map in with:
 - keys representing SObjects API names
 - values representing [SObject interface](https://github.com/Ziemniakoss/lwc-typings-generator/wiki/Using-typings-for-SObject#usage)
+
+# Lightning Namespace
+
+Lightning namespace contains special types that only have meaning in lwc environment.
+
+## Navigation Namespace
+
+### Page References
+
+All page reference types are stored in special map named PageRefereceTypes.
+Keys in this map represent specific page reference identifiers.
+```ts
+/** @type {lightning.navigation.PageReferenceTypes["standard__objectPage"]} */
+const sobjectPagePageReference = {
+}
+```
