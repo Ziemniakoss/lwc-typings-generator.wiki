@@ -9,8 +9,15 @@ Salesforce namespace contains helper types related to Salesforce instance proper
 Type containing all existing tab's API names.
 
 ```js
-/** @type {Salesforce.TabApiName}*/
+/** @type {Salesforce.TabApiName} */
+```
 
+## ApplicationApiName
+
+Type containing all existing apps's API names.
+
+```js
+/** @type {Salesforce.ApplicationApiName} */
 ```
 
 # Schema namespace
