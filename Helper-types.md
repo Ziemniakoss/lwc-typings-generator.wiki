@@ -12,12 +12,29 @@ Type containing all existing tab's API names.
 /** @type {Salesforce.TabApiName} */
 ```
 
+## FlowApiName
+
+Type containing all existing flows names.
+Useful for new component, "lightning-flow".
+```js
+/** @type {Salesforce.FlowApiName} */
+```
+
 ## ApplicationApiName
 
 Type containing all existing apps's API names.
 
 ```js
 /** @type {Salesforce.ApplicationApiName} */
+```
+
+## GlobalValueSets sub-namesapce
+
+Namespace containing types representing global picklist values.
+For example, if you have global picklist value set with API name "MyPicklist", you can use:
+```js
+/** @type {Salesforce.GlobalValueSets.MyPicklist */
+const value = "value from picklist";
 ```
 
 # Schema namespace
