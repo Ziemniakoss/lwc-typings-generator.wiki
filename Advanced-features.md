@@ -1,6 +1,4 @@
-# Advanced
-
-## Project config
+# Project config
 
 Since version 6.0.0 it is possible to set up generator config.
 It allows developers on single project to share typings configuration, like:
@@ -8,7 +6,7 @@ It allows developers on single project to share typings configuration, like:
 - folder to which typings should be generated
 - share custom typings that otherwise would be included in js code
 
-### "Array notation" of paths
+## "Array notation" of paths
 
 Paths to files and folders in config are represented by arrays.
 So if you wanted to point to file
@@ -23,14 +21,14 @@ the correct way to do so is to create array like this
 Why? 
 I thought it would be best way to represent paths without OS-specific path separators.
 
-### Generate config
+## Generate config
 
 To generate config, simply run
 ```sh
 sfdx typings:lwc:config:create
 ```
 
-### Specify typings folder
+## Specify typings folder
 
 In generated config, you can specify in which folder typings should be generated.
 To do so, in config file set `typingsPath` property like this:
@@ -49,7 +47,7 @@ my/typings/dir
 ```
 This can be useful if you want to setup Type Script to check LWC code.
 
-### Specify custom typings
+## Specify custom typings
 
 Since version 6.0.0 it is possible to include custom typings in project.
 This allows to extract types from js files declared using obscure jsDocs to separate files outside of sfdx project structure.
@@ -100,7 +98,7 @@ Example config with custom typings:
 }
 ```
 
-### Declaring SObjects used on front end
+## Declaring SObjects used on front end
 
 In case you are sure some SObject will be used on front end, you can specify `usedSObjectNames` property in config.
 This property accepts map with:
